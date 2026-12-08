@@ -32,7 +32,7 @@ The sample can be built and executed for the
 :zephyr:board:`frdm_mcxc444` as follows:
 
 .. zephyr-app-commands::
-   :zephyr-app: samples/drivers/adc/adc_power_measure
+   :zephyr-app: app
    :board: frdm_mcxc444/mcxc444
    :goals: build flash
    :compact:

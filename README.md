@@ -1,4 +1,4 @@
-# Power Shield ADC Sample
+# Power Shield
 
 This repository now carries the Zephyr ADC power measurement sample from
 `zephyrproject-rtos/zephyr` PR #105807, adapted to live in this repository's
@@ -20,7 +20,12 @@ This repository now carries the Zephyr ADC power measurement sample from
 From a Zephyr workspace with this repository available as the application:
 
 ```sh
+export ZEPHYR_BASE=<your zephyr base>
+```
+
+```sh
 west build -b frdm_mcxc444/mcxc444 app
+west flash --runner jlink --id 001062780013
 ```
 
 To try another supported board, replace the board name with one of the boards
@@ -39,7 +44,3 @@ The current integration platforms for this sample are:
 - `frdm_mcxc444`
 - `mimxrt1040_evk`
 
-## Notes
-
-The application content was moved from the upstream Zephyr sample path:
-`samples/drivers/adc/adc_power_measure`.

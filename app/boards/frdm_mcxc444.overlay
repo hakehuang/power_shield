@@ -26,7 +26,6 @@
 	#size-cells = <0>;
 
 	/*
-	 * To use this sample:
 	 * - Connect ADC0 SE0 signal to voltage between 0~3.3V (J4 pin 1)
 	 */
 
@@ -39,6 +38,9 @@
 		zephyr,resolution = <12>;
 	};
 
+	/*
+	 * - Connect ADC0 SE3 signal to voltage between 0~3.3V (J4 pin 5)
+	 */
 	channel@3 {
 		reg = <0x3>;
 		zephyr,gain = "ADC_GAIN_1";
@@ -48,6 +50,9 @@
 		zephyr,resolution = <12>;
 	};
 
+	/*
+	 * - Connect ADC0 SE4 signal to voltage between 0~3.3V (J4 pin 3)
+	 */
 	channel@4 {
 		reg = <0x4>;
 		zephyr,gain = "ADC_GAIN_1";
@@ -57,6 +62,9 @@
 		zephyr,resolution = <12>;
 	};
 
+	/*
+	 * - Connect ADC0 SE7 signal to voltage between 0~3.3V (J4 pin 7)
+	 */
 	channel@7 {
 		reg = <0x7>;
 		zephyr,gain = "ADC_GAIN_1";
